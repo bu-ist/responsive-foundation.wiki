@@ -22,12 +22,12 @@ Push the `master` branch to Github and curate the resulting entry in the release
 #### 5. Merge `master` into `develop` and push
 In the left panel under "Branches" checkout the `develop` branch and then click and drag `master` on top of `develop` to merge. Make sure that "Always generate a merge commit" is checked. Push these changes.
 
-#### 5. Update the framework and child starter theme
+#### 6. Update the framework and child starter theme
 The `master` branch of [Responsive Framework](https://github.com/bu-ist/responsive-framework) should always point to the latest stable tag of Foundation.
 
 Follow the instructions in [the Framework wiki](https://github.com/bu-ist/responsive-framework/wiki/Creating-a-new-release) to create a new Framework release.
 
 Also be sure to update the [Responsive Child Starter theme](https://github.com/bu-ist/responsive-child-starter) that new themes always start with the latest version of Foundation. (No special release workflow there; just update `bower.json` to reference the new tag, run `bower update`, commit and push).
 
-#### 6. Communication
+#### 7. Communication
 Paste the release link in Slack (#cms) using @channel (e.g. https://github.com/bu-ist/responsive-foundation/releases/tag/1.0.1).
