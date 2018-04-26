@@ -10,11 +10,11 @@ The following files should show changes:
 
 Stage all changes and commit using "Version bump to x.x.x" as the commit message.
 
-#### 2. Merge your release branch into `master`
-In the left panel under "Branches" checkout the `master` branch and then click and drag your release branch on top of `master` to merge. Make sure that "Always generate a merge commit" is checked.
+#### 2. Push your release branch and open a pull request to `master` to merge
+You'll need to get a final set of eyes for review before closing the pull request and finalizing the release. Once you do, go ahead and merge.
 
-#### 3. Push to Github and edit the release page
-Push the `master` branch to Github and curate the resulting entry in the releases page (https://github.com/bu-ist/responsive-foundation/releases/). When pushing, make sure that "Push All Tags" is checked under "Options".
+#### 3. Create the tag and release
+Head to the releases page (https://github.com/bu-ist/responsive-foundation/releases/). Draft a new release, and add your release number and choose `master` as the target branch. Describe the release and add items from CHANGELOG.md in the description.
 
 #### 4. Merge `master` into `develop` and push
 In the left panel under "Branches" checkout the `develop` branch and then click and drag `master` on top of `develop` to merge. Make sure that "Always generate a merge commit" is checked. Push these changes.
