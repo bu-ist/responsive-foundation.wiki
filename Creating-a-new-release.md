@@ -17,7 +17,7 @@ You'll need to get a final set of eyes for review before closing the pull reques
 Head to the releases page (https://github.com/bu-ist/responsive-foundation/releases/). Draft a new release, and add your release number and choose `master` as the target branch. Describe the release and add items from CHANGELOG.md in the description.
 
 #### 4. Merge `master` into `develop` and push
-In the left panel under "Branches" checkout the `develop` branch and then click and drag `master` on top of `develop` to merge. Make sure that "Always generate a merge commit" is checked. Push these changes.
+Pull to update `master` now in Tower. Then, in the left panel under "Branches" checkout the `develop` branch and then click and drag `master` on top of `develop` to merge. Make sure that "Always generate a merge commit" is checked. Push these changes.
 
 #### 5. Update the framework and child starter theme
 The `master` branch of [Responsive Framework](https://github.com/bu-ist/responsive-framework) should always point to the latest stable tag of Foundation.
