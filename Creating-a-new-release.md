@@ -17,7 +17,7 @@ In the left panel under "Branches" checkout the `master` branch and then click a
 In the left panel under "Branches" right-click on the `master` branch and select "Create new tag from "master"...". Enter the tag number and a simple message ("Release x.x.x.").
 
 #### 4. Push to Github and edit the release page
-Push the `master` branch to Github and curate the resulting entry in the releases page (https://github.com/bu-ist/responsive-framework/releases). When pushing, make sure that "Push All Tags" is checked under "Options".
+Push the `master` branch to Github and curate the resulting entry in the releases page (https://github.com/bu-ist/responsive-foundation/releases/). When pushing, make sure that "Push All Tags" is checked under "Options".
 
 #### 5. Merge `master` into `develop` and push
 In the left panel under "Branches" checkout the `develop` branch and then click and drag `master` on top of `develop` to merge. Make sure that "Always generate a merge commit" is checked. Push these changes.
