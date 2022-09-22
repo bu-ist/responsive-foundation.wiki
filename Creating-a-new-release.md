@@ -5,26 +5,25 @@ From the `develop` branch, create a new release branch labeled `release/VERSIONN
 
 The following files should show changes:
 * CHANGELOG.md
-* bower.json
 * package.json
 
 Stage all changes and commit using "Version bump to x.x.x" as the commit message.
 
-#### 2. Push your release branch and open a pull request to `master` to merge
+#### 2. Push your release branch and open a pull request to `main` to merge
 You'll need to get a final set of eyes for review before closing the pull request and finalizing the release. Once you do, go ahead and merge.
 
 #### 3. Create the tag and release
 Head to the releases page (https://github.com/bu-ist/responsive-foundation/releases/). Draft a new release, and add your release number and choose `master` as the target branch. Describe the release and add items from CHANGELOG.md in the description.
 
-#### 4. Merge `master` into `develop` and push
-Pull to update `master` now in Tower. Then, in the left panel under "Branches" checkout the `develop` branch and then click and drag `master` on top of `develop` to merge. Make sure that "Always generate a merge commit" is checked. Push these changes.
+#### 4. Merge `main` into `develop` and push
+Pull to update `main` now in Tower. Then, in the left panel under "Branches" checkout the `develop` branch and then click and drag `main` on top of `develop` to merge. Make sure that "Always generate a merge commit" is checked. Push these changes.
 
 #### 5. Update the framework and child starter theme
-The `master` branch of [Responsive Framework](https://github.com/bu-ist/responsive-framework) should always point to the latest stable tag of Foundation.
+The `main` branch of [Responsive Framework](https://github.com/bu-ist/responsive-framework) should always point to the latest stable tag of Foundation.
 
 Follow the instructions in [the Framework wiki](https://github.com/bu-ist/responsive-framework/wiki/Creating-a-new-release) to create a new Framework release.
 
-Also be sure to update the [Responsive Child Starter theme](https://github.com/bu-ist/responsive-child-starter) that new themes always start with the latest version of Foundation. (No special release workflow there; just update `bower.json` to reference the new tag, run `bower update`, commit and push).
+Also be sure to update the [Responsive Child Starter theme](https://github.com/bu-ist/responsive-child-starter) that new themes always start with the latest version of Foundation. (No special release workflow there; just update `package.json` to reference the new tag, run `npm install`, commit and push).
 
 #### 6. Communication
-Paste the release link in Slack (#cms) using @channel (e.g. https://github.com/bu-ist/responsive-foundation/releases/tag/1.0.1).
+Paste the release link in Slack (#id-product-updates) with a summary of notes (e.g. https://github.com/bu-ist/responsive-foundation/releases/tag/1.0.1).
