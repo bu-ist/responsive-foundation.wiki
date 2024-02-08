@@ -14,7 +14,7 @@ This version of Foundation is used in:
 - A number of custom child themes
 
 ## 5x
-This version of Foundation is used in: 
+This version of Foundation had structural changes and includes NPM packages that are imported instead of directly importing the git repo as in older releases. This version of Foundation is used in: 
 - 5.0.1 in Responsive Child Starter 3x used as a template for starting custom child themes of Responsive Framework 3x. See: https://github.com/bu-ist/responsive-child-starter-3x/blob/develop/package.json#L26
 - A number of custom child themes
 
