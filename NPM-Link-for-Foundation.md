@@ -10,6 +10,7 @@ It is important to note a few key points about how NPM link works before using i
 - You must first go into the origin repo, in our case `responsive-foundation` and run `npm link`. This sets up the symbolic link to this folder in that more global node location on your machine. Only after doing that can you then make use of the symbolic link within another repo. 
 - `npm link` behaves differently in NPM versions 7+. See: https://github.com/npm/cli/issues/2339. Specifically the way dependencies of a linked package such as `responsive-foundation` are handled is different and breaks the build. The dependencies are not installed for responsive-foundation. In fact it will actually remove dependencies for some unknown reason that had been previously installed with `npm install`. In newer versions of NPM this issue has been address with an extra step that must be taken outlined below.
 
+![npm-link-example](https://github.com/bu-ist/responsive-foundation/assets/3139096/209666a4-e3ce-4259-8bc2-3fce23bd7e8c)
 
 
 ## For Node versions less than 16 and Responsive Foundation versions less than 5.0
