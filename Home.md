@@ -3,7 +3,7 @@ Responsive Foundation has several versions currently in use and requiring mainte
 See https://bu-ist.github.io/responsive-foundation/ for more on each version.
 
 ## 6
-- In Development
+- In Development. For use with block-enabled themes.
 
 ## 5.???
 This version of Foundation had structural changes and includes NPM packages that are imported instead of directly importing the git repo as in older releases. This version of Foundation is used in: 
