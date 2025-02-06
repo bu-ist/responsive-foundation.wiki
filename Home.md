@@ -5,19 +5,21 @@ See https://bu-ist.github.io/responsive-foundation/ for more on each version.
 ## 6
 - In Development. For use with block-enabled themes.
 
-## 5.???
+## 5.0.1
 This version of Foundation had structural changes and includes NPM packages that are imported instead of directly importing the git repo as in older releases. This version of Foundation is used in: 
-- Responsive Child Starter 3x used as a template for starting custom child themes of Responsive Framework 3x. See: https://github.com/bu-ist/responsive-child-starter-3x/blob/develop/package.json#L26
+- [Responsive Child Starter 3x](https://github.com/bu-ist/responsive-child-starter-3x/blob/develop/package.json#L26) used as a template for starting custom child themes of Responsive Framework 3x.
+  - Add `"@bostonuniversity/burf-customizations": "^5.0.1",` to your package.json
 - [Used by...](https://github.com/search?q=org%3Abu-ist+%40bostonuniversity%2Fburf-customizations&type=code)
 
 
-## 4.0.1
+## 4.0.2
 This version of Foundation is used in: 
-- Responsive Child Starter used as a template for starting custom child themes of Responsive Framework 2x. See: https://github.com/bu-ist/responsive-child-starter/blob/develop/package.json#L47
+- [Responsive Child Starter (2x)](https://github.com/bu-ist/responsive-child-starter/blob/develop/package.json#L47) used as a template for starting custom child themes of Responsive Framework 2x.
+  - Add `"responsive-foundation": "git+ssh://git@github.com:bu-ist/responsive-foundation#v4",` to your package.json
 - [Used by...](https://github.com/search?q=org%3Abu-ist+bu-ist%2Fresponsive-foundation%234.&type=code)
 
 
-## 3.2.4
+## 3.2.5
 This version of Foundation is used in:
 - Responsive Framework 2x (parent theme) see: https://github.com/bu-ist/responsive-framework/blob/develop/package.json#L80
 - Responsive Framework 3x (parent theme) see: https://github.com/bu-ist/responsive-framework-3x/blob/develop/package.json#L81
