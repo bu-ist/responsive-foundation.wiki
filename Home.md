@@ -23,6 +23,7 @@ This version of Foundation is used in:
 This version of Foundation is used in:
 - Responsive Framework 2x (parent theme) see: https://github.com/bu-ist/responsive-framework/blob/develop/package.json#L80
 - Responsive Framework 3x (parent theme) see: https://github.com/bu-ist/responsive-framework-3x/blob/develop/package.json#L81
+  - Add `"responsive-foundation": "git+ssh://git@github.com:bu-ist/responsive-foundation#v3",` to your package.json
 - [Used by...](https://github.com/search?q=org%3Abu-ist+bu-ist%2Fresponsive-foundation%233.&type=code)
 
 ## 2.1.12
