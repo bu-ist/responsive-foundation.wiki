@@ -38,7 +38,6 @@ When you're ready to create a new release, follow these instructions. In this ex
 #### 5. Publish npm Package (v5+ ONLY)
 
 - As soon as you create a new release, the [`Publish all packages to npmjs`](https://github.com/bu-ist/responsive-foundation/actions/workflows/publish.yml) action will run. It will use the code from that release.
-<img width="914" alt="packages" src="https://github.com/user-attachments/assets/0d247b03-b70a-4cf0-a68a-bf7344024e47" />
 
 #### ??
 ~LATEST VERSION ONLY! Merge `main` into `develop` and push/Pull to update `main` now in Tower. Then, in the left panel under "Branches" checkout the `develop` branch and then click and drag `main` on top of `develop` to merge. Make sure that "Always generate a merge commit" is checked. Push these changes.~ maybe these branches are going away...
