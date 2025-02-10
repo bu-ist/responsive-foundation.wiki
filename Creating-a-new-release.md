@@ -35,10 +35,9 @@ When you're ready to create a new release, follow these instructions. In this ex
 - Draft a new release, and select your release number.
 - Describe the release and add items from CHANGELOG.md in the description.
 
-#### 5. Create the npm Package (v5+ ONLY)
+#### 5. Publish npm Package (v5+ ONLY)
 
-- Make a new package(s) by doing ???
-- Publish the new package(s) Go to [Actions > Publish all packages to npmjs](https://github.com/bu-ist/responsive-foundation/actions/workflows/publish.yml) and run the workflow.
+- As soon as you create a new release, the [`Publish all packages to npmjs`](https://github.com/bu-ist/responsive-foundation/actions/workflows/publish.yml) action will run. It will use the code from that release.
 <img width="914" alt="packages" src="https://github.com/user-attachments/assets/0d247b03-b70a-4cf0-a68a-bf7344024e47" />
 
 #### ??
