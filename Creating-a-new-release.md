@@ -34,12 +34,9 @@ When you're ready to create a new release, follow these instructions. In this ex
 - Head to the releases page (https://github.com/bu-ist/responsive-foundation/releases/).
 - Draft a new release, and select your release number.
 - Describe the release and add items from CHANGELOG.md in the description.
+- v5+ ONLY - As soon as you create a new release, the [`Publish all packages to npmjs`](https://github.com/bu-ist/responsive-foundation/actions/workflows/publish.yml) action will run. It will use the code from that release to publish a npm package.
 
-#### 5. Publish npm Package (v5+ ONLY)
-
-- As soon as you create a new release, the [`Publish all packages to npmjs`](https://github.com/bu-ist/responsive-foundation/actions/workflows/publish.yml) action will run. It will use the code from that release.
-
-#### 6. Update the framework and child starter themes
+#### 5. Update the framework and child starter themes
 
 - v3
   - [Responsive Framework 2](https://github.com/bu-ist/responsive-framework)
@@ -52,6 +49,6 @@ When you're ready to create a new release, follow these instructions. In this ex
 - v6
   - [Responsive Child Starter 3x block-editor](https://github.com/bu-ist/responsive-child-starter-3x-block-editor)
 
-#### 7. Communication
+#### 6. Let Everyone Know!
 
 - Paste the release link in Slack (#id-product-updates) with a summary of notes (e.g. https://github.com/bu-ist/responsive-foundation/releases/tag/1.0.1).
