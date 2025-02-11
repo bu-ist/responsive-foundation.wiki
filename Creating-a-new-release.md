@@ -40,11 +40,11 @@ When you're ready to create a new release, follow these instructions. In this ex
 
 - v3
   - [Responsive Framework 2](https://github.com/bu-ist/responsive-framework)
+  - [Responsive Framework 3](https://github.com/bu-ist/responsive-framework-3x)
 - v4
   - [Responsive Child Starter 2x](https://github.com/bu-ist/responsive-child-starter)
   - [Static Starter](https://github.com/bu-ist/r-static-starter)
 - v5
-  - [Responsive Framework 3](https://github.com/bu-ist/responsive-framework-3x)
   - [Responsive Child Starter 3x](https://github.com/bu-ist/responsive-child-starter-3x)
 - v6
   - [Responsive Child Starter 3x block-editor](https://github.com/bu-ist/responsive-child-starter-3x-block-editor)
