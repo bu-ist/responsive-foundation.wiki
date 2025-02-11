@@ -39,14 +39,18 @@ When you're ready to create a new release, follow these instructions. In this ex
 
 - As soon as you create a new release, the [`Publish all packages to npmjs`](https://github.com/bu-ist/responsive-foundation/actions/workflows/publish.yml) action will run. It will use the code from that release.
 
-#### ??
-~LATEST VERSION ONLY! Merge `main` into `develop` and push/Pull to update `main` now in Tower. Then, in the left panel under "Branches" checkout the `develop` branch and then click and drag `main` on top of `develop` to merge. Make sure that "Always generate a merge commit" is checked. Push these changes.~ maybe these branches are going away...
+#### 6. Update the framework and child starter themes
 
-#### 6. Update the framework and child starter theme
-
-- The `main` branch of [Responsive Framework](https://github.com/bu-ist/responsive-framework) should always point to the latest stable tag of Foundation.
-- Follow the instructions in [the Framework wiki](https://github.com/bu-ist/responsive-framework/wiki/Creating-a-new-release) to create a new Framework release.
-- Also be sure to update the [Responsive Child Starter theme](https://github.com/bu-ist/responsive-child-starter) that new themes always start with the latest version of Foundation. (No special release workflow there; just update `package.json` to reference the new tag, run `npm install`, commit and push).
+- v3
+  - [Responsive Framework 2](https://github.com/bu-ist/responsive-framework)
+- v4
+  - [Responsive Child Starter 2x](https://github.com/bu-ist/responsive-child-starter)
+  - [Static Starter](https://github.com/bu-ist/r-static-starter)
+- v5
+  - [Responsive Framework 3](https://github.com/bu-ist/responsive-framework-3x)
+  - [Responsive Child Starter 3x](https://github.com/bu-ist/responsive-child-starter-3x)
+- v6
+  - [Responsive Child Starter 3x block-editor](https://github.com/bu-ist/responsive-child-starter-3x-block-editor)
 
 #### 7. Communication
 
