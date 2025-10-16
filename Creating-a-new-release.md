@@ -1,6 +1,47 @@
-This repo contains multiple active versions. All development should occur in working branches before being merged into the specific version branch. `develop` is reserved for the latest version (as of Feb. 2025, this is v5).
+This repo contains multiple active versions. All development should occur in working branches before being merged into the specific version branch.
 
-When you're ready to create a new release, follow these instructions. In this example we are using version 5:
+When you're ready to create a new release, follow these instructions. 
+
+### Using version 6:
+
+#### 1. Create a release branch
+
+- From the `v6` branch, create a new release branch following the pattern `v6/task-description`. An example would be `v6/bugfix-marquee`.
+- Do whatever work it is that you do.
+- Update the new version in `package.json`. You also need to update the version in the package.json files inside each of the package folders:
+  - ./package.json: 5 instances
+  - ./burf-base/package.json: 1 instance
+  - ./burf-customizations/package.json: 2 instances
+  - ./burf-theme/package.json: 2 instances
+  - ./burf-tools/package.json: 2 instances
+- Add a section in `CHANGELOG.md` describing changes introduced by this release.
+- Stage all changes and commit as normal.
+
+#### 2. Push your release branch and open a pull request to `v6` to merge
+
+- You'll need to do a code review before closing the pull request and finalizing the release. Once you do, merge and delete your working branch.
+
+#### 3. Create the tag
+
+- In tower, make sure your local `v6` branch is up to date.
+- Then right click it and select _create new tag from v6_.
+- Set the name to the current version.
+- Push to remote.
+
+#### 4. Create the release
+
+- Head to the releases page (https://github.com/bu-ist/responsive-foundation/releases/).
+- Draft a new release, and select your release number.
+- Describe the release and add items from CHANGELOG.md in the description.
+- As soon as you create a new release, the [`Publish all packages to npmjs`](https://github.com/bu-ist/responsive-foundation/actions/workflows/publish.yml) action will run. It will use the code from that release to publish a npm package.
+
+#### 5. Update the child starter themes
+
+- v6
+  - [Responsive Child Starter 3x block-editor](https://github.com/bu-ist/responsive-child-starter-3x-block-editor)
+
+
+### Using version 5 or previous:
 
 #### 1. Create a release branch
 
@@ -20,7 +61,6 @@ When you're ready to create a new release, follow these instructions. In this ex
 #### 2. Push your release branch and open a pull request to `v5` to merge
 
 - You'll need to do a code review before closing the pull request and finalizing the release. Once you do, merge and delete your working branch.
-- If you are working on the latest version, you must do a second PR into `develop`. IE: `develop` and `v<latest>` should always be identical.
 
 #### 3. Create the tag
 
@@ -46,8 +86,6 @@ When you're ready to create a new release, follow these instructions. In this ex
   - [Static Starter](https://github.com/bu-ist/r-static-starter)
 - v5
   - [Responsive Child Starter 3x](https://github.com/bu-ist/responsive-child-starter-3x)
-- v6
-  - [Responsive Child Starter 3x block-editor](https://github.com/bu-ist/responsive-child-starter-3x-block-editor)
 
 #### 6. Let Everyone Know!
 
