@@ -9,7 +9,7 @@ When you're ready to create a new release, follow these instructions.
 - From the `v6` branch, create a new release branch following the pattern `v6/task-description`. An example would be `v6/bugfix-marquee`.
 - Do whatever work it is that you do.
 - Update the new version in `package.json`. You also need to update the version in the package.json files inside each of the package folders:
-  - ./package.json: 5 instances
+  - ./package.json: 1 instance
   - ./burf-base/package.json: 1 instance
   - ./burf-customizations/package.json: 2 instances
   - ./burf-theme/package.json: 2 instances
