@@ -2,7 +2,7 @@ This repo contains multiple active versions. All development should occur in wor
 
 When you're ready to create a new release, follow these instructions. 
 
-### Using version 6:
+## Version 6:
 
 #### 1. Create a release branch
 
@@ -41,7 +41,7 @@ When you're ready to create a new release, follow these instructions.
   - [Responsive Child Starter 3x block-editor](https://github.com/bu-ist/responsive-child-starter-3x-block-editor)
 
 
-### Using version 5 or previous:
+## Version 5 or previous:
 
 #### 1. Create a release branch
 
