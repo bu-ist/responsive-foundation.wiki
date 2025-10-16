@@ -11,7 +11,7 @@ When you're ready to create a new release, follow these instructions.
 - Update the new version in `package.json`. You also need to update the version in the package.json files inside each of the package folders:
   - ./package.json: 1 instance
   - ./burf-base/package.json: 1 instance
-  - ./burf-customizations/package.json: 2 instances
+  - ./burf-customizations/package.json: 3 instances
   - ./burf-theme/package.json: 2 instances
   - ./burf-tools/package.json: 2 instances
 - Add a section in `CHANGELOG.md` describing changes introduced by this release.
