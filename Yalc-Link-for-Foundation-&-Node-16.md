@@ -33,6 +33,7 @@ Yalc serves as a replacement for NPM Link. It creates a local package repository
 - In Responsive Foundation create a new branch from develop or off an existing tag @ version 6 or higher (you'll need to use `git` on the command line)
 - In Responsive Child Starter 3x create a new branch from the develop branch to work in.
 - In both repos use `nvm use` to set node to the version specified in the `.nvmrc` file.
+- Run `npm install` in both Responsive Foundation and your theme to install all dependencies. That should install Yalc and other needed tools. 
 
 
 #### In Responsive Foundation's terminal: 
