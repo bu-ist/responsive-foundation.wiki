@@ -37,7 +37,7 @@ Yalc serves as a replacement for NPM Link. It creates a local package repository
 
 
 #### In Responsive Foundation's terminal: 
-Run `yalc publish` or better use the `npm run watch` script which will automate the process in Responsive Foundation. See the documentation in Responsive Foundation for more details on the script. What you need to do in Foundation is have yalc publish each npm package you want to work on to the local repository store. So if you are making changes to burf-theme you'll want to ensure that yalc is publishing @bostonuniversity/burf-theme package and doing so every time you make a code change to it. That is where the `watch` script comes in handy as that will watch for changes and automatically publish updates to the package from your local repo files to the yalc local package repository on your machine.
+Run `npx yalc publish` or better use the `npm run yalc:watch` script which will automate the process in Responsive Foundation. See the documentation in Responsive Foundation for more details on the script. What you need to do in Foundation is have yalc publish each npm package you want to work on to the local repository store. So if you are making changes to burf-theme you'll want to ensure that yalc is publishing @bostonuniversity/burf-theme package and doing so every time you make a code change to it. That is where the `watch` script comes in handy as that will watch for changes and automatically publish updates to the package from your local repo files to the yalc local package repository on your machine.
 
 
 #### In Responsive Child Starter's terminal:
